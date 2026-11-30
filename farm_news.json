@@ -1,6 +1,6 @@
 {
- "for_date": "2026-11-29",
- "built_utc": "2026-11-29T16:11:43.562665Z",
+ "for_date": "2026-11-30",
+ "built_utc": "2026-11-30T09:50:34.820352Z",
  "sources": {
   "Gainesway": "ok 0",
   "Claiborne": "ok 6",
@@ -238,28 +238,6 @@
    ],
    "title": "Thirteen Weanlings Kick off Keeneland November for PRINCE OF MONACO",
    "link": "https://claibornefarm.com/thirteen-weanlings-kick-off-keeneland-november-for-prince-of-monaco/?utm_source=rss&utm_medium=rss&utm_campaign=thirteen-weanlings-kick-off-keeneland-november-for-prince-of-monaco",
-   "graded": false,
-   "kind": "feed"
-  },
-  {
-   "date": "2026-10-30",
-   "farm": "Claiborne",
-   "sires": [
-    "Prince of Monaco"
-   ],
-   "title": "Sale-Leading Six Weanlings On Offer for PRINCE OF MONACO at Fasig-Tipton November",
-   "link": "https://claibornefarm.com/sale-leading-six-weanlings-on-offer-for-prince-of-monaco-at-fasig-tipton-november/?utm_source=rss&utm_medium=rss&utm_campaign=sale-leading-six-weanlings-on-offer-for-prince-of-monaco-at-fasig-tipton-november",
-   "graded": false,
-   "kind": "feed"
-  },
-  {
-   "date": "2026-10-30",
-   "farm": "Gainesway",
-   "sires": [
-    "Charge It"
-   ],
-   "title": "CHARGE IT Weanlings Make Debut at Fasig Tipton November",
-   "link": "https://gainesway.com/charge-it-weanlings-make-debut-at-fasig-tipton-november/",
    "graded": false,
    "kind": "feed"
   }

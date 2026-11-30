@@ -4271,8 +4271,8 @@ def black_type_of(text):
     return bool(_re.search(_BT_STAKES, t)) and not _re.search(_BT_NOT, t, _re.I)
 BT_HTML = ('<span class="bt-icon" style="font-size:13px;vertical-align:middle">\u270f\ufe0f</span>&nbsp;'
            '<span class="black-type" style="display:inline-block;background:#000000;background-color:#000000;color:#ffffff;'
-           'font-size:9px;font-weight:bold;letter-spacing:1px;padding:2px 6px;border-radius:3px;vertical-align:middle;'
-           'white-space:nowrap">BLACK TYPE</span>')
+           'font-size:11px;font-weight:900;letter-spacing:1px;padding:3px 7px;border-radius:3px;vertical-align:middle;'
+           'white-space:nowrap"><b style="font-weight:900">BLACK TYPE</b></span>')
 
 def row(horse, syn, text, place=None, bt=None):
     h = str(horse or 'UNKNOWN').upper()

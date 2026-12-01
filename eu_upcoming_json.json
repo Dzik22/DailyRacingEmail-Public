@@ -1,24 +1,24 @@
 [
  {
-  "day_label": "YESTERDAY — Sun Nov 29",
+  "day_label": "YESTERDAY — Mon Nov 30",
+  "races": []
+ },
+ {
+  "day_label": "TODAY — Tue Dec 1",
+  "races": []
+ },
+ {
+  "day_label": "TOMORROW — Next 7 days from Wed Dec 2",
   "races": [
    {
     "grade": "LR",
-    "race_name": "Prix Max Sicard - 17eme Etape Du Defi Du Galop - G.camprubi",
-    "date_short": "Sun\nNov 29",
-    "track": "Toulouse",
+    "race_name": "Prix Luthier",
+    "date_short": "Wed\nDec 2",
+    "track": "Deauville",
     "country": "FR",
     "flag": "🇫🇷",
-    "dist_surface": "1m4f · Turf"
+    "dist_surface": "7½f · AW"
    }
   ]
- },
- {
-  "day_label": "TODAY — Mon Nov 30",
-  "races": []
- },
- {
-  "day_label": "TOMORROW — Next 7 days from Tue Dec 1",
-  "races": []
  }
 ]

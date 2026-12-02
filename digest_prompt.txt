@@ -2053,13 +2053,23 @@ EXECUTE THESE SEARCHES IN ORDER:
 7. mcp__Gmail__search_threads({"query": "from:(woodfordracing.ccsend.com OR benhaggin@woodfordracing.ccsend.com OR bill@woodford-racing.com OR ben@woodford-racing.com) newer_than:14d in:anywhere"})
    ⚠️ WOODFORD post-race emails come from `benhaggin@woodfordracing.ccsend.com` (Constant Contact bulk sender). Subject format: "HORSENAME - Chart - Race Replay - Comments - DATE - TRACK". Body contains: chart quote (verbatim), Cherie DeVaux quote, next-step plan. When you see this pattern → open every thread with get_thread and extract the horse name (subject prefix) + full trainer quote for stable_updates.
 
+8. mcp__Gmail__search_threads({"query": "(sold OR claimed OR \"sales day\" OR \"through the ring\" OR purchased OR \"bought back\" OR RNA OR \"not sold\" OR \"private sale\") from:(teamvalor.com OR eclipsetbpartners.com OR joincommonwealth.com OR woodford OR woodfordracing.ccsend.com OR middlehamparkracing.net OR middlehamparkoffice@gmail.com OR liam.middlehamparkracing@gmail.com OR wasabistables.com OR finalfurlongracingstable.com OR rtpsyndicate.co.uk OR rtpracing OR rainbowsendracingstable@gmail.com OR bradleythoroughbreds.com OR prb-bradleythoroughbreds.com@shared1.ccsend.com OR noreply@theracingmanager.com) newer_than:14d in:anywhere"})
+   ⚠️ MARKET TRANSACTIONS (added Dec 2 2026 — MISSED: Team Valor's "CALMLY - Sold", emily@teamvalor.com, Dec 1:
+   "CALMLY was sold at Tattersalls for 130,000gns (about $178,000). She was purchased by Kim Bartlett.").
+   Calmly was not in MASTER_TABLE, so the not-Mike's-horse rule below threw the mail away. A syndicate writing
+   to Mike as "Partner" about a sale IS about his horse — sold horses drop off the barn list, which is exactly
+   why the master-table filter must NOT apply to transactions.
+
 For EVERY unique thread returned across all of these searches, call mcp__Gmail__get_thread with FULL_CONTENT to read the complete body.
 
 EXTRACT RULES:
 - For each Master Table horse mention found in any email body, create ONE evidence entry per (horse, email) pair
 - "quote" must be ≥20 chars copied VERBATIM from the email body — no paraphrasing, no summarizing, no invented content
 - If an email body has no Master Table horse names, skip that email entirely
-- If an email mentions a horse name NOT in MASTER_TABLE, skip that mention (it's not Mike's horse)
+- If an email mentions a horse name NOT in MASTER_TABLE, skip that mention (it's not Mike's horse) — EXCEPT for TRANSACTIONS below
+- TRANSACTIONS (MASTER_TABLE filter does NOT apply): any email FROM a syndicate sender (never from michaeljdzik@gmail.com — ignore Mike's own forwards and his comments) that reports one of the syndicate's horses being SOLD (auction or private sale), CLAIMED, bought back / RNA / not sold, or bought by the syndicate → add ONE entry to the top-level "transactions" array:
+  {"horse", "syndicate", "kind": "SOLD"|"CLAIMED"|"RNA"|"PRIVATE SALE"|"PURCHASED", "price": verbatim figure(s) incl. currency, e.g. "130,000gns (about $178,000)" ("" if none stated), "venue": sale or track, e.g. "Tattersalls" ("" if none), "buyer": verbatim ("" if none), "date": YYYY-MM-DD the email was sent, "sender", "subject", "quote": ≥20 chars VERBATIM from the body}
+  A "going through the ring" / live-link notice with no outcome is NOT a transaction. Bulk newsletters' sale-results tables for horses the syndicate does NOT own are NOT transactions.
 - Detect MPR entries: any thread from middlehamparkoffice@gmail.com / liam.middlehamparkracing@gmail.com / mike.middlehamparkracing@gmail.com / mike@middlehamparkracing.net ("Mike Prince", added Nov 9 2026 at Mike Dzik's request -- his "MPR Update - Capricious Star" came from mike.middlehamparkracing@gmail.com) / tom.middlehamparkracing@gmail.com / jamie@middlehamparkracing.net / "Tom Palin" with subject containing "Entry" or "Declared" → set is_mpr_entry: true
 - Detect self-declared: any thread from michaeljdzik@gmail.com with "declared" in subject → set is_self_declared: true
 - Syndicate mapping (use this for the syndicate field):
@@ -2092,6 +2102,20 @@ OUTPUT — return ONLY valid JSON matching this exact schema (no preamble, no ma
       "is_self_declared": false
     }
   ],
+  "transactions": [
+    {
+      "horse": "Calmly",
+      "syndicate": "Team Valor",
+      "kind": "SOLD",
+      "price": "130,000gns (about $178,000)",
+      "venue": "Tattersalls",
+      "buyer": "Kim Bartlett",
+      "date": "2026-12-01",
+      "sender": "emily@teamvalor.com",
+      "subject": "CALMLY - Sold",
+      "quote": "CALMLY was sold at Tattersalls for 130,000gns (about $178,000)."
+    }
+  ],
   "summary": {
     "total_evidence_entries": 1,
     "threads_searched": 8,
@@ -2102,7 +2126,7 @@ OUTPUT — return ONLY valid JSON matching this exact schema (no preamble, no ma
   }
 }
 
-If no syndicate emails matched any Master Table horse: return {"version":"4e.1","evidence":[],"summary":{"total_evidence_entries":0,"threads_searched":N,"threads_read":N,"syndicates_with_evidence":[],"mpr_entry_subjects":[],"self_declared_subjects":[]}}.
+If no syndicate emails matched any Master Table horse: return {"version":"4e.1","evidence":[],"transactions":[...any found, else empty],"summary":{"total_evidence_entries":0,"threads_searched":N,"threads_read":N,"syndicates_with_evidence":[],"mpr_entry_subjects":[],"self_declared_subjects":[]}}.
 NEVER fabricate evidence. If the email body does not contain the claim, do not include the claim.
 Return JSON only — no markdown fences, no commentary.
 ```
@@ -2155,6 +2179,17 @@ if problems:
     for p in problems: print('  ' + p)
     sys.exit(1)
 
+# MARKET TRANSACTIONS (Dec 2 2026 — Calmly sale missed). Optional array; bad rows are dropped, never fatal.
+_tx_ok = []
+for i, t in enumerate(ev.get('transactions') or []):
+    if not isinstance(t, dict): continue
+    if t.get('syndicate') not in VALID_SYN or len(str(t.get('quote', ''))) < 20 or not str(t.get('horse', '')).strip() \
+       or 'michaeljdzik' in str(t.get('sender', '')).lower():
+        print('STEP_4e_TX_DROP: transactions[' + str(i) + '] ' + str(t.get('horse')) + ' — bad syndicate/quote/sender'); continue
+    _tx_ok.append(t)
+open('/tmp/step_4tx_data.json', 'w').write(json.dumps({'version': '4tx.1', 'transactions': _tx_ok}, indent=2))
+print('STEP_4e_TRANSACTIONS: ' + str(len(_tx_ok)) + ' — ' + ', '.join(str(t.get('horse')) + ' ' + str(t.get('kind')) for t in _tx_ok))
+
 # Write gate file in the format Step 6b master gate expects
 gate = {
     'thread_count': ev['summary'].get('threads_read', 0),
@@ -2180,6 +2215,7 @@ If the validator exits with error → re-invoke the Task subagent. The subagent'
 - Step 7.1 stable_updates entries MUST be sourced from /tmp/step_4e_evidence.json — every `text` field paraphrases (or quotes) the corresponding `quote` field from one or more evidence entries for that horse; every `source` field copies verbatim from one of those evidence entries.
 - ENTRIES section pulls MPR entries (`is_mpr_entry: true`) and self-declared entries (`is_self_declared: true`) from /tmp/step_4e_evidence.json.
 - If a horse has zero evidence in the file → OMIT it from stable_updates entirely. No placeholders.
+- MARKET TRANSACTIONS: /tmp/step_4tx_data.json (written by the capture above) is read DIRECTLY by the Step 7.5 generator and rendered in 💼 MARKET TRANSACTIONS (Sire Lines section). Do NOT copy transactions into stable_updates or top10 — a sold horse is usually not in MASTER TABLE and would fail the stable_updates gate.
 
 ## STEP 4f — COMPILE MY STABLE DATA
 ⚠️⚠️⚠️ HARD GATE — STOP AND DO NOT CONTINUE. Find `STEP_4e_DONE` in your output above.
@@ -4478,6 +4514,33 @@ except Exception as _bcx:
 # mirror; Step 0.4 downloads it to /tmp/mirror_sire_lines.json. USA fallback: Step 5-DRF's
 # optional `winner_sire`. Self-contained and NEVER raises -- any problem means s_sire stays ''.
 s_sire = ''
+# MARKET TRANSACTIONS (Dec 2 2026 — Mike: Team Valor's "CALMLY - Sold" was missed). Syndicate emails reporting one
+# of Mike's horses SOLD / CLAIMED / RNA / bought, from Step 4e -> /tmp/step_4tx_data.json. Shown FIRST in the
+# Market Transactions box with the syndicate badge. Last 7 days only. Never raises.
+_tx_rows = []
+try:
+    _txc = (_dt.today() - _td(days=7)).isoformat()
+    _txl = [t for t in json.load(open('/tmp/step_4tx_data.json')).get('transactions', []) if str(t.get('date', '')) >= _txc]
+    _txl.sort(key=lambda t: str(t.get('date', '')), reverse=True)
+    _txseen = set()
+    def _esc(v): return str(v or '').strip().replace('&', '&amp;').replace('<', '&lt;')
+    for t in _txl:
+        _k = (str(t.get('horse', '')).lower().strip(), str(t.get('kind', '')).upper())
+        if _k in _txseen: continue
+        _txseen.add(_k)
+        try: _tdd = _dt.fromisoformat(str(t.get('date'))); _tds = _tdd.strftime('%a %b ') + str(_tdd.day)
+        except Exception: _tds = str(t.get('date', ''))
+        _bits = ['💰 <b>' + (_esc(t.get('kind')).upper() or 'SOLD') + '</b>']
+        if _esc(t.get('venue')): _bits.append(_esc(t.get('venue')))
+        if _esc(t.get('price')): _bits.append('<b>' + _esc(t.get('price')) + '</b>')
+        if _esc(t.get('buyer')): _bits.append('Buyer: ' + _esc(t.get('buyer')))
+        _bits.append(_tds)
+        _tx_rows.append(row(t.get('horse'), t.get('syndicate'), ' &nbsp;·&nbsp; '.join(_bits), 0))
+    if _tx_rows: print('MARKET_TX: ' + str(len(_tx_rows)) + ' — ' + ', '.join(str(t.get('horse')) for t in _txl))
+except FileNotFoundError:
+    pass
+except Exception as _txe:
+    print('MARKET_TX_ERR: ' + str(_txe))
 try:
     _sl = None
     for _slp in ('/tmp/mirror_sire_lines.json', '/tmp/sire_lines.json'):
@@ -4557,7 +4620,7 @@ try:
         _fn_all = [x for x in (_fn or {}).get('items', []) if str(x.get('date', '')) >= _cut]
         _fn_items = [x for x in _fn_all if x.get('kind') != 'share' and x.get('link') not in _hit_links]
         _fn_items.sort(key=lambda x: (bool(x.get('graded')), str(x.get('date', ''))), reverse=True)
-        _sh_rows = []
+        _sh_rows = list(_tx_rows)
         for x in sorted([x for x in _fn_all if x.get('kind') == 'share'], key=lambda x: str(x.get('date', '')), reverse=True)[:8]:
             try: _xd = _dt.fromisoformat(str(x.get('date'))); _xds = _xd.strftime('%a %b ') + str(_xd.day)
             except Exception: _xds = str(x.get('date', ''))
@@ -4584,19 +4647,22 @@ try:
         s_sire = (hdr('\U0001f9ec', 'Sire Lines') + '<div class="horse-gap"></div>\n'
                   + '<div class="story"><p>' + _intro + '</p></div>\n'
                   + sub('\U0001f3c6', 'GRADED WINNERS BY YOUR SIRES — LAST 7 DAYS', _sl_rows)
-                  + SSB + '\n' + sub('\U0001f4bc', 'SHARE MARKET — SALES &amp; LISTINGS, LAST 7 DAYS', _sh_rows)
+                  + SSB + '\n' + sub('\U0001f4bc', 'MARKET TRANSACTIONS — HORSE SALES, CLAIMS &amp; SHARES, LAST 7 DAYS', _sh_rows)
                   + SSB + '\n' + sub('\U0001f4f0', 'NEWS ON YOUR SIRES — FARMS &amp; TDN, LAST 7 DAYS', _fn_rows)
                   + '<div style="height:20px;background:#fff"></div>\n')
         if not _sl_rows:
             s_sire = s_sire.replace('No data this week.', 'No G1/G2/G3 winners by your sires in the last 7 days.', 1)
         if not _sh_rows:
-            s_sire = s_sire.replace('No data this week.', 'No share sales or listings reported for your sires in the last 7 days.', 1)
+            s_sire = s_sire.replace('No data this week.', 'No horse sales, claims or sire-share deals in the last 7 days.', 1)
         if not _fn_rows:
             s_sire = s_sire.replace('No data this week.', 'No farm or TDN news about your sires in the last 7 days.', 1)
         print('SIRE_LINES: ' + str(len(_sl_rows)) + ' graded winner(s) in the last 7 days, data for ' + str(_sl_for))
 except Exception as _slx:
     s_sire = ''
     print('SIRE_LINES_ERR: ' + str(_slx) + ' -- section skipped, digest unaffected')
+if not s_sire and _tx_rows:   # sire data missing must never hide a sale of Mike's own horse
+    s_sire = (hdr('\U0001f4bc', 'Market Transactions') + '<div class="horse-gap"></div>\n'
+              + sub('\U0001f4bc', 'MARKET TRANSACTIONS — HORSE SALES, CLAIMS &amp; SHARES, LAST 7 DAYS', _tx_rows))
 
 upd = d.get('stable_updates',[])
 s2 = hdr('\U0001f40e','Stable Updates') + '<div class="horse-gap"></div>\n'

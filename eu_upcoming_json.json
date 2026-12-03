@@ -1,10 +1,6 @@
 [
  {
-  "day_label": "YESTERDAY — Tue Dec 1",
-  "races": []
- },
- {
-  "day_label": "TODAY — Wed Dec 2",
+  "day_label": "YESTERDAY — Wed Dec 2",
   "races": [
    {
     "grade": "LR",
@@ -18,7 +14,11 @@
   ]
  },
  {
-  "day_label": "TOMORROW — Next 7 days from Thu Dec 3",
+  "day_label": "TODAY — Thu Dec 3",
+  "races": []
+ },
+ {
+  "day_label": "TOMORROW — Next 7 days from Fri Dec 4",
   "races": []
  }
 ]

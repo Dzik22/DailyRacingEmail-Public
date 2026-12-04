@@ -1,11 +1,11 @@
 {
- "for_date": "2026-12-03",
- "built_utc": "2026-12-03T08:56:03.713983Z",
+ "for_date": "2026-12-04",
+ "built_utc": "2026-12-04T01:59:39.261727Z",
  "sources": {
   "Gainesway": "ok 0",
   "Claiborne": "ok 6",
   "Taylor Made": "ok 1",
-  "WinStar": "ok 1",
+  "WinStar": "fail Failed to perform, curl: (60) SSL: no alternative certificate subject name match",
   "Airdrie Stud": "ok 0",
   "Lane's End": "fail HTTP 404",
   "Hill 'n' Dale": "ok 0 new",
@@ -265,7 +265,6 @@
    "Accomplishments",
    "Oscar Performance",
    "Stallion History",
-   "Keeneland November",
    "Mill Ridge Club",
    "2027 Stud Fee: $7,500 LF",
    "Four-Time Grade 1 Winner",

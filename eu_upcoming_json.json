@@ -1,24 +1,24 @@
 [
  {
-  "day_label": "YESTERDAY — Wed Dec 2",
+  "day_label": "YESTERDAY — Thu Dec 3",
+  "races": []
+ },
+ {
+  "day_label": "TODAY — Fri Dec 4",
+  "races": []
+ },
+ {
+  "day_label": "TOMORROW — Next 7 days from Sat Dec 5",
   "races": [
    {
     "grade": "LR",
-    "race_name": "Prix Luthier",
-    "date_short": "Wed\nDec 2",
-    "track": "Deauville",
-    "country": "FR",
-    "flag": "🇫🇷",
-    "dist_surface": "7½f · AW"
+    "race_name": "Unibet Hyde Stakes (Listed)",
+    "date_short": "Wed\nDec 9",
+    "track": "Kempton (AW)",
+    "country": "GB",
+    "flag": "🇬🇧",
+    "dist_surface": "1m · AW"
    }
   ]
- },
- {
-  "day_label": "TODAY — Thu Dec 3",
-  "races": []
- },
- {
-  "day_label": "TOMORROW — Next 7 days from Fri Dec 4",
-  "races": []
  }
 ]

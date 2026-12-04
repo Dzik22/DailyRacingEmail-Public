@@ -1,11 +1,11 @@
 {
  "for_date": "2026-12-04",
- "built_utc": "2026-12-04T05:52:44.847244Z",
+ "built_utc": "2026-12-04T15:52:31.594414Z",
  "sources": {
   "Gainesway": "ok 0",
   "Claiborne": "ok 6",
   "Taylor Made": "ok 1",
-  "WinStar": "fail Failed to perform, curl: (60) SSL: no alternative certificate subject name match",
+  "WinStar": "ok 1",
   "Airdrie Stud": "ok 0",
   "Lane's End": "fail HTTP 404",
   "Hill 'n' Dale": "ok 0 new",

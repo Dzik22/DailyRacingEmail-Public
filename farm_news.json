@@ -1,10 +1,10 @@
 {
  "for_date": "2026-12-09",
- "built_utc": "2026-12-09T16:27:55.907288Z",
+ "built_utc": "2026-12-09T18:51:43.734322Z",
  "sources": {
   "Gainesway": "ok 0",
   "Claiborne": "ok 5",
-  "Taylor Made": "ok 1",
+  "Taylor Made": "ok 2",
   "WinStar": "ok 1",
   "Airdrie Stud": "ok 0",
   "Lane's End": "fail HTTP 404",
@@ -76,6 +76,17 @@
   }
  ],
  "items": [
+  {
+   "date": "2026-12-09",
+   "farm": "Taylor Made",
+   "sires": [
+    "Dr. Schivel"
+   ],
+   "title": "Taylor Made Stallions’ State-Bred Initiative Program returns for 2027",
+   "link": "https://www.taylormadestallions.com/taylor-made-stallions-state-bred-initiative-program-returns-for-2027/",
+   "graded": false,
+   "kind": "feed"
+  },
   {
    "date": "2026-12-09",
    "farm": "Hill 'n' Dale",

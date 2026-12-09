@@ -1,6 +1,6 @@
 {
- "for_date": "2026-12-08",
- "built_utc": "2026-12-08T19:29:02.235788Z",
+ "for_date": "2026-12-09",
+ "built_utc": "2026-12-09T12:44:01.533116Z",
  "sources": {
   "Gainesway": "ok 0",
   "Claiborne": "ok 5",
@@ -8,7 +8,7 @@
   "WinStar": "ok 1",
   "Airdrie Stud": "ok 0",
   "Lane's End": "fail HTTP 404",
-  "Hill 'n' Dale": "ok 0 new",
+  "Hill 'n' Dale": "ok 1 new",
   "Mill Ridge": "ok 0 new",
   "Murmur Farm": "ok 0 new",
   "TDN": "ok 1, 0 graded wins"
@@ -76,6 +76,17 @@
   }
  ],
  "items": [
+  {
+   "date": "2026-12-09",
+   "farm": "Hill 'n' Dale",
+   "sires": [
+    "Army Mule"
+   ],
+   "title": "Lamirada - 2026 - Glorious Song Stakes",
+   "link": "https://www.hillndalefarms.com/army-mule",
+   "graded": false,
+   "kind": "page"
+  },
   {
    "date": "2026-11-23",
    "farm": "Hill 'n' Dale",
@@ -205,6 +216,7 @@
    "Friesan Fire - Crafty Toast by Crafty Prospector",
    "Catalogue Style Pedigree",
    "\" data-provider-name=\"YouTube\">",
+   "Lamirada - 2026 - Glorious Song Stakes",
    "Ground Support - 2026 - Glen Cove",
    "Ground Support - 2026 Pebbles (G3)",
    "Hillerito - 2025 Dream Supreme Stakes",

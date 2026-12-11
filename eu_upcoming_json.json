@@ -12,6 +12,15 @@
   "races": [
    {
     "grade": "LR",
+    "race_name": "Prix Miss Satamixa",
+    "date_short": "Sat\nDec 12",
+    "track": "Deauville",
+    "country": "FR",
+    "flag": "🇫🇷",
+    "dist_surface": "7½f · AW"
+   },
+   {
+    "grade": "LR",
     "race_name": "Unibet Wild Flower Stakes (Listed)",
     "date_short": "Wed\nDec 16",
     "track": "Kempton (AW)",

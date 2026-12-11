@@ -1,24 +1,14 @@
 [
  {
-  "day_label": "YESTERDAY — Wed Dec 9",
-  "races": [
-   {
-    "grade": "LR",
-    "race_name": "Unibet Hyde Stakes (Listed Race)",
-    "date_short": "Wed\nDec 9",
-    "track": "Kempton (AW)",
-    "country": "GB",
-    "flag": "🇬🇧",
-    "dist_surface": "1m · AW"
-   }
-  ]
- },
- {
-  "day_label": "TODAY — Thu Dec 10",
+  "day_label": "YESTERDAY — Thu Dec 10",
   "races": []
  },
  {
-  "day_label": "TOMORROW — Next 7 days from Fri Dec 11",
+  "day_label": "TODAY — Fri Dec 11",
+  "races": []
+ },
+ {
+  "day_label": "TOMORROW — Next 7 days from Sat Dec 12",
   "races": [
    {
     "grade": "LR",

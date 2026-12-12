@@ -1,6 +1,6 @@
 {
- "for_date": "2026-12-11",
- "built_utc": "2026-12-11T21:53:50.907451Z",
+ "for_date": "2026-12-12",
+ "built_utc": "2026-12-12T00:25:32.838486Z",
  "sources": {
   "Gainesway": "ok 0",
   "Claiborne": "ok 5",
@@ -11,7 +11,7 @@
   "Hill 'n' Dale": "ok 0 new",
   "Mill Ridge": "ok 0 new",
   "Murmur Farm": "ok 0 new",
-  "TDN": "ok 1, 0 graded wins"
+  "TDN": "ok 0, 0 graded wins"
  },
  "sires": [
   {
@@ -163,39 +163,6 @@
    "link": "https://www.hillndalefarms.com/army-mule",
    "graded": false,
    "kind": "page"
-  },
-  {
-   "date": "2026-11-11",
-   "farm": "Claiborne",
-   "sires": [
-    "Mindframe"
-   ],
-   "title": "MINDFRAME Mares In Demand at Keeneland November",
-   "link": "https://claibornefarm.com/mindframe-mares-in-demand-at-keeneland-november/?utm_source=rss&utm_medium=rss&utm_campaign=mindframe-mares-in-demand-at-keeneland-november",
-   "graded": false,
-   "kind": "feed"
-  },
-  {
-   "date": "2026-11-11",
-   "farm": "Claiborne",
-   "sires": [
-    "Prince of Monaco"
-   ],
-   "title": "Successful Keeneland Debut for PRINCE OF MONACO Weanlings",
-   "link": "https://claibornefarm.com/successful-keeneland-debut-for-prince-of-monaco-weanlings/?utm_source=rss&utm_medium=rss&utm_campaign=successful-keeneland-debut-for-prince-of-monaco-weanlings",
-   "graded": false,
-   "kind": "feed"
-  },
-  {
-   "date": "2026-11-11",
-   "farm": "TDN",
-   "sires": [
-    "Arzak"
-   ],
-   "title": "100k Gun Pilot Weanling Pushes Keeneland November Over 2025’s Gross Total In Penultimate Session",
-   "link": "https://www.thoroughbreddailynews.com/100k-gun-pilot-weanling-pushes-keeneland-november-over-2025s-gross-total-in-penultimate-session/",
-   "graded": false,
-   "kind": "share"
   }
  ],
  "pages": {

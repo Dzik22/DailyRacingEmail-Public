@@ -1,14 +1,10 @@
 [
  {
-  "day_label": "YESTERDAY — Thu Dec 10",
+  "day_label": "YESTERDAY — Fri Dec 11",
   "races": []
  },
  {
-  "day_label": "TODAY — Fri Dec 11",
-  "races": []
- },
- {
-  "day_label": "TOMORROW — Next 7 days from Sat Dec 12",
+  "day_label": "TODAY — Sat Dec 12",
   "races": [
    {
     "grade": "LR",
@@ -18,7 +14,12 @@
     "country": "FR",
     "flag": "🇫🇷",
     "dist_surface": "7½f · AW"
-   },
+   }
+  ]
+ },
+ {
+  "day_label": "TOMORROW — Next 7 days from Sun Dec 13",
+  "races": [
    {
     "grade": "LR",
     "race_name": "Unibet Wild Flower Stakes (Listed Race)",

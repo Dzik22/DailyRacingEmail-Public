@@ -1,6 +1,6 @@
 {
  "for_date": "2026-12-13",
- "built_utc": "2026-12-13T19:52:47.169523Z",
+ "built_utc": "2026-12-13T22:47:22.539493Z",
  "sources": {
   "Gainesway": "ok 0",
   "Claiborne": "ok 5",
@@ -11,7 +11,7 @@
   "Hill 'n' Dale": "ok 0 new",
   "Mill Ridge": "ok 0 new",
   "Murmur Farm": "ok 0 new",
-  "TDN": "ok 0, 0 graded wins"
+  "TDN": "ok 1, 0 graded wins"
  },
  "sires": [
   {
@@ -76,6 +76,17 @@
   }
  ],
  "items": [
+  {
+   "date": "2026-12-13",
+   "farm": "TDN",
+   "sires": [
+    "Army Mule"
+   ],
+   "title": "Army Mule’s Ground Support Much the Best in Turfway’s My Charmer",
+   "link": "https://www.thoroughbreddailynews.com/army-mules-ground-support-much-the-best-in-turfways-my-charmer/",
+   "graded": false,
+   "kind": "news"
+  },
   {
    "date": "2026-12-09",
    "farm": "Taylor Made",

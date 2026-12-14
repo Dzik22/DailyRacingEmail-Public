@@ -5166,8 +5166,11 @@ if 'class=\"section-header\"' not in h: problems.append('MISSING: section-header
 if 'class=\"race-table\"' not in h: problems.append('MISSING: race-table class — Upcoming/Recap uses MARKDOWN instead of HTML tables')
 if 'display:inline-table' not in h: problems.append('MISSING: silk badges (display:inline-table absent) — re-run Step 7.5')
 if 'bgcolor=' not in h: problems.append('MISSING: silk colored cells (bgcolor=) — re-run Step 7.5')
-if 'class=\"grade-g1\"' not in h and 'class=\"grade-g2\"' not in h and 'class=\"grade-g3\"' not in h:
-    problems.append('MISSING: grade icon spans (class=grade-g1/g2/g3) — Upcoming/Recap missing grade icons')
+# DEC 14 2026 FIX: a quiet mid-December Monday had ONE race in Upcoming -- a Listed race (grade-listed) --
+# and no G1/G2/G3 anywhere, so this check refused a correct digest and Mike got an AGENT ERROR. Listed
+# races count, and a race table with zero rows of any grade is the only real defect.
+if 'class=\"race-table\"' in h and not any(('class=\"grade-' + _g + '\"') in h for _g in ('g1', 'g2', 'g3', 'listed')):
+    problems.append('MISSING: grade icon spans (class=grade-g1/g2/g3/listed) — Upcoming/Recap rows missing grade icons')
 # Bad patterns that indicate manual HTML:
 BAD_HEADERS = ['📚 MY STABLE', '📚MY STABLE', '🔆 TOP 10', '🔆TOP 10', '💰 SALES', '💰SALES']
 for bh in BAD_HEADERS:

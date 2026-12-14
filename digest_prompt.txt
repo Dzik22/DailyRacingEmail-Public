@@ -4909,6 +4909,13 @@ def _inline_css(_doc, _css):
                 self.stack.append(_el); self.kids.append({})
     _p = _P(); _p.feed(_doc); _p.close()
     return ''.join(_p.out)
+# DEC 14 2026 FIX — THE RUN DIED HERE ("Step 7.5/7.6 did not produce verified HTML"). A Top 10 / Sales
+# headline containing a bare ampersand ("TDN Q&A: ...") reached the inliner. HTMLParser reads "&A" as
+# an entity reference and the parser wrote it back as "&A;", so the visible-text guard below saw a
+# change, shipped the UN-inlined HTML, and Step 7.6's Gmail inline-style gate failed the digest.
+# Escape every bare & (one not already starting a real entity) BEFORE inlining. Browsers and Gmail
+# render "&amp;" exactly as "&", so nothing the reader sees changes -- and AT&T, B&B, Q&A are safe.
+html = _re.sub(r'&(?!(?:#[0-9]+|#[xX][0-9a-fA-F]+|[A-Za-z][A-Za-z0-9]*);)', '&amp;', html)
 _pre_inline = html
 html = _inline_css(html, css)
 _vis = lambda s: _re.sub(r'\s+', ' ', _re.sub(r'<[^>]+>', '', _re.sub(r'<style>.*?</style>', '', s, flags=_re.S))).strip()

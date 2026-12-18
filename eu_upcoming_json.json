@@ -1,24 +1,14 @@
 [
  {
-  "day_label": "YESTERDAY — Wed Dec 16",
-  "races": [
-   {
-    "grade": "LR",
-    "race_name": "Unibet Wild Flower Stakes (Listed Race)",
-    "date_short": "Wed\nDec 16",
-    "track": "Kempton (AW)",
-    "country": "GB",
-    "flag": "🇬🇧",
-    "dist_surface": "1m4f · AW"
-   }
-  ]
- },
- {
-  "day_label": "TODAY — Thu Dec 17",
+  "day_label": "YESTERDAY — Thu Dec 17",
   "races": []
  },
  {
-  "day_label": "TOMORROW — Next 7 days from Fri Dec 18",
+  "day_label": "TODAY — Fri Dec 18",
+  "races": []
+ },
+ {
+  "day_label": "TOMORROW — Next 7 days from Sat Dec 19",
   "races": []
  }
 ]

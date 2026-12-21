@@ -19,6 +19,16 @@
  },
  {
   "day_label": "TOMORROW — Next 7 days from Tue Dec 22",
-  "races": []
+  "races": [
+   {
+    "grade": "LR",
+    "race_name": "Midnite Quebec Stakes (Listed)",
+    "date_short": "Sat\nDec 26",
+    "track": "Lingfield (AW)",
+    "country": "GB",
+    "flag": "🇬🇧",
+    "dist_surface": "1m2f · AW"
+   }
+  ]
  }
 ]

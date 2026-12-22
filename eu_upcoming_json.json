@@ -28,6 +28,15 @@
     "country": "GB",
     "flag": "🇬🇧",
     "dist_surface": "1m2f · AW"
+   },
+   {
+    "grade": "LR",
+    "race_name": "Prix Arcangues",
+    "date_short": "Wed\nDec 23",
+    "track": "Deauville",
+    "country": "FR",
+    "flag": "🇫🇷",
+    "dist_surface": "1m4½f · AW"
    }
   ]
  }

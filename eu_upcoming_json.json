@@ -1,34 +1,11 @@
 [
  {
-  "day_label": "YESTERDAY — Mon Dec 21",
-  "races": [
-   {
-    "grade": "LR",
-    "race_name": "Prix Petite Etoile",
-    "date_short": "Mon\nDec 21",
-    "track": "Deauville",
-    "country": "FR",
-    "flag": "🇫🇷",
-    "dist_surface": "1m1½f · AW"
-   }
-  ]
- },
- {
-  "day_label": "TODAY — Tue Dec 22",
+  "day_label": "YESTERDAY — Tue Dec 22",
   "races": []
  },
  {
-  "day_label": "TOMORROW — Next 7 days from Wed Dec 23",
+  "day_label": "TODAY — Wed Dec 23",
   "races": [
-   {
-    "grade": "LR",
-    "race_name": "Midnite Quebec Stakes (Listed)",
-    "date_short": "Sat\nDec 26",
-    "track": "Lingfield (AW)",
-    "country": "GB",
-    "flag": "🇬🇧",
-    "dist_surface": "1m2f · AW"
-   },
    {
     "grade": "LR",
     "race_name": "Prix Arcangues",
@@ -37,6 +14,20 @@
     "country": "FR",
     "flag": "🇫🇷",
     "dist_surface": "1m4½f · AW"
+   }
+  ]
+ },
+ {
+  "day_label": "TOMORROW — Next 7 days from Thu Dec 24",
+  "races": [
+   {
+    "grade": "LR",
+    "race_name": "Midnite Quebec Stakes (Listed Race)",
+    "date_short": "Sat\nDec 26",
+    "track": "Lingfield (AW)",
+    "country": "GB",
+    "flag": "🇬🇧",
+    "dist_surface": "1m2f · AW"
    }
   ]
  }

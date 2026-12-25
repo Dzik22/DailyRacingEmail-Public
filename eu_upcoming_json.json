@@ -1,24 +1,14 @@
 [
  {
-  "day_label": "YESTERDAY — Wed Dec 23",
-  "races": [
-   {
-    "grade": "LR",
-    "race_name": "Prix Arcangues",
-    "date_short": "Wed\nDec 23",
-    "track": "Deauville",
-    "country": "FR",
-    "flag": "🇫🇷",
-    "dist_surface": "1m4½f · AW"
-   }
-  ]
- },
- {
-  "day_label": "TODAY — Thu Dec 24",
+  "day_label": "YESTERDAY — Thu Dec 24",
   "races": []
  },
  {
-  "day_label": "TOMORROW — Next 7 days from Fri Dec 25",
+  "day_label": "TODAY — Fri Dec 25",
+  "races": []
+ },
+ {
+  "day_label": "TOMORROW — Next 7 days from Sat Dec 26",
   "races": [
    {
     "grade": "LR",

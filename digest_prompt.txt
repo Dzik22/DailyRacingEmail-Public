@@ -3663,6 +3663,19 @@ Compare the VERIFY output to the WebFetch raw response. EVERY race from WebFetch
 
 ## STEP 7.0.6 — EU YESTERDAY CACHE LOAD (Gmail inbox → eu_upcoming_json.json — MANDATORY after Step 7.0.5)
 
+🛑🛑 RETIRED DEC 28 2026 (per Mike: "stop sending these") — THE GMAIL EU_CACHE IS GONE. 🛑🛑
+Mike's Drafts folder filled with one EU_CACHE draft a day. YESTERDAY's EU races now come from the
+EU mirror JSON (Step 0.4), which GitHub builds the evening before with the full race list, so the
+Gmail cache is no longer needed. Do NOT call list_drafts, do NOT search for EU_CACHE, and do NOT run
+Actions 1-3 below. Run ONLY this, then go straight to the Step 7.5 gate:
+```bash
+python3 -c "
+open('/tmp/step_7_0_6_done.txt','w').write('RETIRED')
+print('EU_CACHE_RETIRED: YESTERDAY uses the EU mirror JSON')
+"
+```
+(Everything below in this step is kept for history only. Never execute it.)
+
 ⚠️ THIS STEP IS MANDATORY. Do NOT skip it. YESTERDAY races from public sources are often incomplete first thing in the morning — many race result pages haven't updated yet. This step loads the full previous-day race list from the EU_CACHE **draft** saved by Step 8b of the prior run and injects it into the YESTERDAY slot of eu_upcoming_json.json.
 
 ⚠️⚠️ SEP 29 2026 — THIS STEP SILENTLY FOUND NOTHING FOR ~10 WEEKS. Two compounding faults, both fixed below:
@@ -5326,7 +5339,16 @@ Elements that MUST NOT appear in /tmp/digest_draft.html (generator never produce
 
 ⚠️ Use parameter name `htmlBody` — NEVER `body`, `text`, or `content`.
 
-## STEP 8b — SAVE TODAY EU CACHE TO GMAIL (MANDATORY — runs after Step 8 create_draft)
+## STEP 8b — SAVE TODAY EU CACHE TO GMAIL — 🛑 RETIRED DEC 28 2026 (DO NOT RUN)
+
+🛑🛑 RETIRED DEC 28 2026 (per Mike: "stop sending these"). NEVER create an `EU_CACHE` draft — or any
+draft other than the digest itself (and the AGENT ERROR draft when the build truly fails). Step 7.0.6
+no longer reads the cache; YESTERDAY comes from the EU mirror JSON. Run ONLY this and finish:
+```bash
+python3 -c "open('/tmp/step_8b_done.txt','w').write('RETIRED'); print('STEP_8b_RETIRED: no EU_CACHE draft created')"
+```
+(Everything below in this step is kept for history only. Never execute it.)
+
 
 ⚠️ THIS STEP IS MANDATORY. Do NOT skip it. Without this step, tomorrow's YESTERDAY section will show incomplete API data (only G1 races at 6 AM EDT). This step saves today's EU races as an unsent Gmail **draft**. Step 7.0.6 reads that draft next morning via `list_drafts`.
 
@@ -5391,7 +5413,7 @@ except Exception as e:
 - EU UPCOMING IS UNCONDITIONAL (LOCKED — BLOCKING): Step 7.0.5 MUST call WebFetch on thestatsdontlie.com and produce /tmp/eu_upcoming_json.json before Step 6b. An upcoming section containing ONLY USA races when eu_upcoming_json.json has EU race data IS A CRITICAL BUG. If the HTML upcoming section has zero European races but eu_upcoming_json.json is non-empty → the HTML is wrong → fix the JSON and re-run Step 7.5. NEVER skip the SDL WebFetch because you think it's a light EU racing day — only the WebFetch output tells you that. The Racing API is REMOVED — do NOT attempt theracingapi.com curls.
 - GENERATOR IS THE ONLY HTML SOURCE (LOCKED — ABSOLUTE): The Python generator in Step 7.5 is the SOLE producer of the email HTML. The agent NEVER writes HTML independently at any step. No custom headers, syndicates tickers, race day alerts, split-entries sections, or any element not produced by the Step 7.5 generator may appear in the draft. Step 8 passes the verbatim content of /tmp/digest_draft.html — period. If the generator output lacks something → fix the JSON and re-run the generator. NEVER write HTML manually.
 - STEP 8 IS UNCONDITIONAL.
-- STEP 8b IS MANDATORY (EU CACHE SAVE — LOCKED): After Step 8 create_draft succeeds, Step 8b MUST run — call `list_drafts` first to confirm Step 7.0.6 ran, then extract TODAY races and call `create_draft` with subject `EU_CACHE YYYY-MM-DD` and `htmlBody` = JSON (NOT `body` — Step 7.0.6 reads `htmlBody`). Skipping Step 8b means tomorrow's YESTERDAY section shows only the G1 the API returns at 6 AM EDT. Write `/tmp/step_8b_done.txt` regardless of outcome. This step NEVER blocks email delivery — but it ALWAYS runs after create_draft.
+- STEP 8b IS RETIRED (DEC 28 2026 — per Mike): NEVER create an EU_CACHE draft; just write /tmp/step_8b_done.txt = RETIRED. The old rule follows for history only: After Step 8 create_draft succeeds, Step 8b MUST run — call `list_drafts` first to confirm Step 7.0.6 ran, then extract TODAY races and call `create_draft` with subject `EU_CACHE YYYY-MM-DD` and `htmlBody` = JSON (NOT `body` — Step 7.0.6 reads `htmlBody`). Skipping Step 8b means tomorrow's YESTERDAY section shows only the G1 the API returns at 6 AM EDT. Write `/tmp/step_8b_done.txt` regardless of outcome. This step NEVER blocks email delivery — but it ALWAYS runs after create_draft.
 - DATE NAMES: Bash output only.
 - HTML ONLY OUTPUT (LOCKED — HIGHEST PRIORITY): htmlBody MUST start with `<!DOCTYPE html><html>`. NEVER plain text or markdown.
 - NO MARKDOWN IN EMAIL BODY (LOCKED): Zero markdown syntax. No `**`, `##`, `* bullets`, `| pipes`, `---`. HTML tags only.

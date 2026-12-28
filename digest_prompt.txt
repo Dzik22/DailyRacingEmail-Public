@@ -246,7 +246,8 @@ Otherworldly          → Eclipse
 Random Recall         → Final Furlong
 Phantom Princess      → RTP Racing
 CS Incharge '25 Filly → Rainbows End      (unnamed — see UNNAMED PROSPECTS)
-Indian Charm '25 Filly→ Rainbows End      (unnamed — see UNNAMED PROSPECTS)
+Indian Charm '25 Filly→ Rainbows End      (named CODORNIZ Dec 22 2026 — use "Codorniz")
+Codorniz              → Rainbows End      (Vekoma × Indian Charm '25 filly, named Dec 22 2026)
 Velvet '25 Filly      → Rainbows End      (unnamed — see UNNAMED PROSPECTS)
 Ransomed Heart '25 Filly → Wasabi         (unnamed — see UNNAMED PROSPECTS)
 Blinkers '25 Filly    → Wasabi            (unnamed — see UNNAMED PROSPECTS)
@@ -1000,7 +1001,7 @@ UPDATES only — never in ENTRIES, RESULTS or WORKS (they are yearlings and cann
 | Canonical handle (use VERBATIM in JSON `horse`) | Sire × Dam (Damsire) | Syndicate | Mike's share |
 |---|---|---|---|
 | CS Incharge '25 Filly     | Cyberknife × CS Incharge (Take Charge Indy)   | Rainbows End | 2.00% |
-| Indian Charm '25 Filly    | Vekoma × Indian Charm (Indian Charlie)        | Rainbows End | 2.00% |
+| Codorniz (Indian Charm '25 Filly — named Dec 2026) | Vekoma × Indian Charm (Indian Charlie) | Rainbows End | 2.00% |
 | Velvet '25 Filly          | Good Magic × Velvet (American Pharoah)        | Rainbows End | 2.00% |
 | Ransomed Heart '25 Filly  | Arabian Lion × Ransomed Heart (IRE) (Galileo) | Wasabi       | 4.00% |
 | Blinkers '25 Filly        | Arabian Lion × Blinkers (Stay Thirsty)        | Wasabi       | 2.00% |
@@ -2044,6 +2045,16 @@ EXECUTE THESE SEARCHES IN ORDER:
 7. mcp__Gmail__search_threads({"query": "from:rainbowsendracingstable@gmail.com newer_than:14d in:anywhere"})
    ⚠️ Rainbow's End mails Mike via BCC to undisclosed-recipients, so they may carry no INBOX label.
    `in:anywhere` is REQUIRED here — an `in:inbox` search can silently return nothing.
+7c. mcp__Gmail__search_threads({"query": "from:(digest@mail.stableconnect.app OR stableconnect.app) newer_than:14d in:anywhere"})
+   ⚠️ StableConnect (added Dec 28 2026, per Mike) — a WEEKLY digest app ("Your Weekly Digest: N updates") that relays
+   partnership posts. Each update block starts with a bracket tag: "[Rainbow's End Racing Stable]" (the partnership)
+   or "[Indian Charm 25]" (a horse) → syndicate "Rainbows End" (map any other partnership tag by name the same way).
+   Use the update's own date ("Dec 22 · 11:02 AM"), not the digest's send date, for the 7-day window.
+   Horse news = a post tagged with a horse, or one that names a MASTER_TABLE horse. Pure stable posts (prayer
+   requests, Chaplaincy letters, Christmas cards, naming ideas, bike drives) are NOT horse news — skip them.
+   Quote the digest text verbatim; the full post lives in the app and cannot be read, so never invent the rest.
+   NAME CHANGE (Dec 22 2026, via StableConnect): the Vekoma × Indian Charm filly is now named CODORNIZ — report
+   her as "Codorniz" (MASTER_TABLE has both names).
 7b. mcp__Gmail__search_threads({"query": "from:(bradleythoroughbreds.com OR prb-bradleythoroughbreds.com@shared1.ccsend.com OR noreply@theracingmanager.com) newer_than:14d in:anywhere"})
    ⚠️ Bradley Thoroughbreds (Pat & Devon Bradley, Lexington) — added Oct 19 2026. Senders: sarah@ / Devon@ /
    prb@bradleythoroughbreds.com, the monthly "BT ... Newsletter" from prb-bradleythoroughbreds.com@shared1.ccsend.com,
@@ -2053,7 +2064,7 @@ EXECUTE THESE SEARCHES IN ORDER:
 7. mcp__Gmail__search_threads({"query": "from:(woodfordracing.ccsend.com OR benhaggin@woodfordracing.ccsend.com OR bill@woodford-racing.com OR ben@woodford-racing.com) newer_than:14d in:anywhere"})
    ⚠️ WOODFORD post-race emails come from `benhaggin@woodfordracing.ccsend.com` (Constant Contact bulk sender). Subject format: "HORSENAME - Chart - Race Replay - Comments - DATE - TRACK". Body contains: chart quote (verbatim), Cherie DeVaux quote, next-step plan. When you see this pattern → open every thread with get_thread and extract the horse name (subject prefix) + full trainer quote for stable_updates.
 
-8. mcp__Gmail__search_threads({"query": "(sold OR claimed OR \"sales day\" OR \"through the ring\" OR purchased OR \"bought back\" OR RNA OR \"not sold\" OR \"private sale\") from:(teamvalor.com OR eclipsetbpartners.com OR joincommonwealth.com OR woodford OR woodfordracing.ccsend.com OR middlehamparkracing.net OR middlehamparkoffice@gmail.com OR liam.middlehamparkracing@gmail.com OR wasabistables.com OR finalfurlongracingstable.com OR rtpsyndicate.co.uk OR rtpracing OR rainbowsendracingstable@gmail.com OR bradleythoroughbreds.com OR prb-bradleythoroughbreds.com@shared1.ccsend.com OR noreply@theracingmanager.com) newer_than:14d in:anywhere"})
+8. mcp__Gmail__search_threads({"query": "(sold OR claimed OR \"sales day\" OR \"through the ring\" OR purchased OR \"bought back\" OR RNA OR \"not sold\" OR \"private sale\") from:(teamvalor.com OR eclipsetbpartners.com OR joincommonwealth.com OR woodford OR woodfordracing.ccsend.com OR middlehamparkracing.net OR middlehamparkoffice@gmail.com OR liam.middlehamparkracing@gmail.com OR wasabistables.com OR finalfurlongracingstable.com OR rtpsyndicate.co.uk OR rtpracing OR rainbowsendracingstable@gmail.com OR stableconnect.app OR bradleythoroughbreds.com OR prb-bradleythoroughbreds.com@shared1.ccsend.com OR noreply@theracingmanager.com) newer_than:14d in:anywhere"})
    ⚠️ MARKET TRANSACTIONS (added Dec 2 2026 — MISSED: Team Valor's "CALMLY - Sold", emily@teamvalor.com, Dec 1:
    "CALMLY was sold at Tattersalls for 130,000gns (about $178,000). She was purchased by Kim Bartlett.").
    Calmly was not in MASTER_TABLE, so the not-Mike's-horse rule below threw the mail away. A syndicate writing
@@ -2082,6 +2093,7 @@ EXTRACT RULES:
   - any sender containing "woodford" (includes benhaggin@woodfordracing.ccsend.com, bill@woodford-racing.com, ben@woodford-racing.com, any @woodfordracing.ccsend.com Constant Contact address) → "Woodford"
   - any sender containing "rtp" → "RTP Racing"
   - rainbowsendracingstable@gmail.com (Bob Scavetta) → "Rainbows End"
+  - digest@mail.stableconnect.app (StableConnect weekly digest) → the syndicate in each update's [bracket tag] ("Rainbow's End Racing Stable" → "Rainbows End"), else per MASTER_TABLE
   - prb@bradleythoroughbreds.com (Pat Bradley — main contact) / any sender containing "bradleythoroughbreds" → "Bradley Thoroughbreds"
   - noreply@theracingmanager.com (app used by several syndicates) → the syndicate the horse belongs to per MASTER_TABLE
   - michaeljdzik@gmail.com (self-sent) → use the syndicate the horse belongs to per MASTER_TABLE
@@ -3075,7 +3087,7 @@ MASTER = {'ulysses rose','tellus mater','saxony charms','celestial siren','cuban
   # stable_updates gate below flagged them as non-MASTER and told the agent to move them to
   # top10 — which is how Mike's own Imply '25 purchase kept vanishing from the digest.
   # The imply-colt key is an alias: Commonwealth's emails call that one a colt, not a filly.
-  'cs incharge \'25 filly','indian charm \'25 filly','velvet \'25 filly',
+  'cs incharge \'25 filly','indian charm \'25 filly','velvet \'25 filly','codorniz',   # Dec 28 2026: Indian Charm filly named Codorniz
   'ransomed heart \'25 filly','blinkers \'25 filly','imply \'25 filly','imply \'25 colt',
   # Oct 19 2026 additions. maria-lee is an alias: Middleham Park spell the dam Maria Lee.
   'marie lee \'25 colt','maria lee \'25 colt','off my stage \'25 filly','theia \'25 filly'}
@@ -3110,6 +3122,7 @@ VALID_SENDERS = {
     'tk@wasabistables.com', 'stallions@wasabistables.com', 'wasabistables.com',
     'dan@finalfurlongracingstable.com', 'vince@finalfurlongracingstable.com', 'finalfurlongracingstable.com',
     'rainbowsendracingstable@gmail.com',
+    'stableconnect.app',   # Dec 28 2026: StableConnect weekly digest (relays Rainbow's End posts)
     'liam.middlehamparkracing@gmail.com',
     # Oct 30 2026: the whitelist was narrower than this prompt's own documented sender list, and two
     # genuine sources failed the source-citation gate on a correct digest.
@@ -4229,7 +4242,7 @@ MASTER = {
   'hypnos':'Woodford','kensai':'Woodford','castiglione':'Woodford',
   'forzuto':'Woodford','early decision':'Woodford',"sharma's magic":'Woodford','quiet on the creek':'Woodford',  # Nov 9 2026 active barn
   # Unnamed 2025 yearling fillies — see UNNAMED PROSPECTS table. Keyed by dam.
-  "cs incharge '25 filly":'Rainbows End', "indian charm '25 filly":'Rainbows End',
+  "cs incharge '25 filly":'Rainbows End', "indian charm '25 filly":'Rainbows End', 'codorniz':'Rainbows End',
   "velvet '25 filly":'Rainbows End', "ransomed heart '25 filly":'Wasabi',
   "blinkers '25 filly":'Wasabi', "imply '25 filly":'Commonwealth',
   # Oct 5 2026: Commonwealth's own emails call the Imply prospect a COLT ("the yearling colt has

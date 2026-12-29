@@ -1,10 +1,10 @@
 {
- "for_date": "2026-12-28",
- "built_utc": "2026-12-28T17:40:58.744378Z",
+ "for_date": "2026-12-29",
+ "built_utc": "2026-12-29T08:17:41.407684Z",
  "sources": {
   "Gainesway": "ok 0",
   "Claiborne": "ok 5",
-  "Taylor Made": "ok 2",
+  "Taylor Made": "ok 1",
   "WinStar": "ok 1",
   "Airdrie Stud": "ok 0",
   "Lane's End": "fail HTTP 404",

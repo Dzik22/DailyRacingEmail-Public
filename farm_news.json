@@ -1,6 +1,6 @@
 {
  "for_date": "2026-12-31",
- "built_utc": "2026-12-31T07:56:27.867005Z",
+ "built_utc": "2026-12-31T10:40:20.612563Z",
  "sources": {
   "Gainesway": "ok 0",
   "Claiborne": "ok 5",
@@ -10,7 +10,7 @@
   "Lane's End": "fail HTTP 404",
   "Hill 'n' Dale": "ok 0 new",
   "Mill Ridge": "ok 0 new",
-  "Murmur Farm": "ok 3 new",
+  "Murmur Farm": "ok 0 new",
   "TDN": "ok 2, 0 graded wins"
  },
  "sires": [

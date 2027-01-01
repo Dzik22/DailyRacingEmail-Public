@@ -10,7 +10,7 @@ print('css blocks',len(m)); subprocess.run(['bash','-c',m[0].group(1)])
 val=block("python3 << 'VALEOF'",'VALEOF')
 gi=s.index('## STEP 7.5'); g0=s.index("python3 << 'PYEOF'",gi); gen=s[s.index('\n',g0)+1:s.index('\nPYEOF\n',g0)]
 v6=block("python3 << 'S76EOF'",'S76EOF')
-H=re.findall(r"^   (.+?) - (.+?) → (.+)$",s,re.M); H+=[('Arabian Lion','Blinkers','Blink Of An Eye'),('Annapolis','Saucily',"Saucily '25 Colt"),('King of Change','Voice','Oracle of Delphi')]; SY={'Blink Of An Eye':'Wasabi',"Saucily '25 Colt":'Wasabi','Oracle of Delphi':'Team Valor'}; print('horses',len(H))
+H=re.findall(r"^   ([A-Z][^-→]+?) - ([A-Z][^→]+?) → ([A-Z].{1,30})$",s,re.M); H+=[('Arabian Lion','Blinkers','Blink Of An Eye'),('Annapolis','Saucily',"Saucily '25 Colt"),('King of Change','Voice','Oracle of Delphi')]; SY={'Blink Of An Eye':'Wasabi',"Saucily '25 Colt":'Wasabi','Oracle of Delphi':'Team Valor'}; print('horses',len(H))
 subj="Woodford Racing ALUMNI HALL - December 1, 2026 Update"; snd='benhaggin@woodfordracing.ccsend.com'
 q="He started under tack with the November group and is galloping."
 def data(n):

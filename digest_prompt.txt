@@ -280,6 +280,32 @@ Forzuto               → Woodford
 Early Decision        → Woodford
 Sharma's Magic        → Woodford
 Quiet on the Creek    → Woodford
+Mannhall '25 Colt          → Woodford   (unnamed 2yo — see UNNAMED PROSPECTS)
+Sea Song '25 Colt          → Woodford   (unnamed 2yo — see UNNAMED PROSPECTS)
+Sweeter Than Wine '25 Colt → Woodford   (unnamed 2yo — see UNNAMED PROSPECTS)
+Team Sport '25 Colt        → Woodford   (unnamed 2yo — see UNNAMED PROSPECTS)
+Dream It Is '25 Colt       → Woodford   (unnamed 2yo — see UNNAMED PROSPECTS)
+Final Escrow '25 Colt      → Woodford   (unnamed 2yo — see UNNAMED PROSPECTS)
+Sorrentina Lemon '25 Colt  → Woodford   (unnamed 2yo — see UNNAMED PROSPECTS)
+Stave '25 Colt             → Woodford   (unnamed 2yo — see UNNAMED PROSPECTS)
+Storie Blue '25 Colt       → Woodford   (unnamed 2yo — see UNNAMED PROSPECTS)
+Goodnight Olive '25 Colt   → Woodford   (unnamed 2yo — see UNNAMED PROSPECTS)
+Princess Huron '25 Colt    → Woodford   (unnamed 2yo — see UNNAMED PROSPECTS)
+Sophia Mia '25 Colt        → Woodford   (unnamed 2yo — see UNNAMED PROSPECTS)
+Tiz a Ghostzapper '25 Colt → Woodford   (unnamed 2yo — see UNNAMED PROSPECTS)
+Todo Sola '25 Colt         → Woodford   (unnamed 2yo — see UNNAMED PROSPECTS)
+Upandcomingstar '25 Colt   → Woodford   (unnamed 2yo — see UNNAMED PROSPECTS)
+Pioneer Princess '25 Colt  → Woodford   (unnamed 2yo — see UNNAMED PROSPECTS)
+Ursula '25 Colt            → Woodford   (unnamed 2yo — see UNNAMED PROSPECTS)
+Blunt Force '25 Colt       → Woodford   (unnamed 2yo — see UNNAMED PROSPECTS)
+Factorofwon '25 Colt       → Woodford   (unnamed 2yo — see UNNAMED PROSPECTS)
+Havin' A Party '25 Colt    → Woodford   (unnamed 2yo — see UNNAMED PROSPECTS)
+Miss Sephora '25 Filly     → Woodford   (unnamed 2yo — see UNNAMED PROSPECTS)
+Miss Exclusive '25 Colt    → Woodford   (unnamed 2yo — see UNNAMED PROSPECTS)
+Graceful Fancy '25 Colt    → Woodford   (unnamed 2yo — see UNNAMED PROSPECTS)
+Casual '25 Colt            → Woodford   (unnamed 2yo — see UNNAMED PROSPECTS)
+Encouraging '25 Colt       → Woodford   (unnamed 2yo — see UNNAMED PROSPECTS)
+Kanta '25 Colt             → Woodford   (unnamed 2yo — see UNNAMED PROSPECTS)
 ```
 
 ⚠️ IMPLY '25 IS A COLT (confirmed by Mike Oct 19 2026; the handle was "Imply '25 Filly" until then).
@@ -287,7 +313,8 @@ Commonwealth's emails say colt — "the yearling colt has arrived at Diamond A F
 "Imply '25 Colt". An old "Imply '25 Filly" spelling is the same horse — still match it. Mike holds 20 shares, confirmed by
 Commonwealth's "Purchase Confirmed!" email of Sep 29 2026.
 
-Woodford also has unnamed 2-year-olds — include under Woodford badge if mentioned.
+⚠️ ADDED JAN 1 2027: Mike's 26 unnamed Woodford 2-year-olds (25 colts, 1 filly; the "Alumni Hall" group), keyed by dam.
+Use the "DAM '25 Colt/Filly" handle above verbatim. Matching rules are in UNNAMED PROSPECTS (Step 2).
 NOT Mike's: Queen Azteca, Armor Supreme, Sirius A, Blackisthenewblack, Want and Power, Warming, Code, Victorious Dream, Capturing, Versailles Road, Twilight Delight, Freaky, Journalism, Speed Shopper, Classic Q, Meaning, Corruption, Roja, Slice, Study, Gstaad, Precise, Napoleon Solo, Constitution River, Golden Tempo, Emerging Market, Thought Process.
 ⚠️ ECLIPSE EMAILS MENTION MANY NON-OWNED HORSES: Eclipse Thoroughbred Partners owns a large stable. Their emails reference many horses that are NOT in Mike's MASTER TABLE. ONLY horses explicitly listed in the MASTER TABLE (Ulysses Rose, Cuban Flame, Otherworldly) are Mike's Eclipse horses. Every other Eclipse-mentioned horse → Top 10 News only. NEVER put a non-MASTER-TABLE Eclipse horse in Stable Updates.
 
@@ -991,12 +1018,12 @@ Three columns: horse name (with optional country suffix in parentheses), age/sex
   read that demonstrably returns the whole tab may trigger the stop-tracking rule.
 - If a horse IS in ACTIVE_BARN but NOT in the MASTER TABLE → new addition → use the syndicate name from the spreadsheet (normalised per the rules above) in the JSON `syndicate` field. The generator SILK dict is keyed by syndicate name, so any horse in a known syndicate (Eclipse, Team Valor, Commonwealth, Woodford, Middleham Park, Wasabi, Final Furlong, RTP Racing, Rainbows End, Bradley Thoroughbreds) will automatically get the correct badge colors
 
-### UNNAMED PROSPECTS (2025 yearlings — no registered name yet)
+### UNNAMED PROSPECTS (foals of 2025 — no registered name yet)
 
 ⚠️ ADDED SEP 29 2026 (six); three more added OCT 19 2026 (Marie Lee colt, Off My Stage + Theia fillies).
-These nine yearlings are Mike's but have no registered name, so nothing in an email
+The nine in the first table and the 26 Woodford 2-year-olds in the second are Mike's but have no registered name, so nothing in an email
 will ever say their name. They are tracked by DAM. Until a name is registered they appear in STABLE
-UPDATES only — never in ENTRIES, RESULTS or WORKS (they are yearlings and cannot be entered to race).
+UPDATES only — never in ENTRIES, RESULTS or WORKS (a horse cannot be entered to race without a name).
 
 | Canonical handle (use VERBATIM in JSON `horse`) | Sire × Dam (Damsire) | Syndicate | Mike's share |
 |---|---|---|---|
@@ -1009,6 +1036,51 @@ UPDATES only — never in ENTRIES, RESULTS or WORKS (they are yearlings and cann
 | Marie Lee '25 Colt        | St Mark's Basilica × Marie Lee (IRE)          | Middleham Park | 2.50% |
 | Off My Stage '25 Filly    | Golden Pal × Off My Stage (More Than Ready)   | Bradley Thoroughbreds | 2.50% |
 | Theia '25 Filly           | American Pharoah × Theia (Curlin)             | Bradley Thoroughbreds | 2.50% |
+
+**WOODFORD 2-YEAR-OLDS OF 2027 (26, added JAN 1 2027 from Mike's stable sheet; 0.30% each; trainer Cherie DeVaux).**
+Woodford calls this group "ALUMNI HALL". They are in training at Eisaman's.
+
+| Canonical handle (use VERBATIM in JSON `horse`) | Sire × Dam (Damsire) | Syndicate | Mike's share |
+|---|---|---|---|
+| Mannhall '25 Colt | Flightline × Mannhall (Into Mischief) | Woodford | 0.30% |
+| Sea Song '25 Colt | Forte × Sea Song (The Factor) | Woodford | 0.30% |
+| Sweeter Than Wine '25 Colt | Flightline × Sweeter Than Wine (Noble Mission) | Woodford | 0.30% |
+| Team Sport '25 Colt | Dialed In × Team Sport (Competitive Edge) | Woodford | 0.30% |
+| Dream It Is '25 Colt | Constitution × Dream It Is (Shackleford) | Woodford | 0.30% |
+| Final Escrow '25 Colt | Practical Joke × Final Escrow (Bernardini) | Woodford | 0.30% |
+| Sorrentina Lemon '25 Colt | Nyquist × Sorrentina Lemon (Lemon Drop Kid) | Woodford | 0.30% |
+| Stave '25 Colt | Forte × Stave (Ghostzapper) | Woodford | 0.30% |
+| Storie Blue '25 Colt | Flightline × Storie Blue (Empire Maker) | Woodford | 0.30% |
+| Goodnight Olive '25 Colt | Not This Time × Goodnight Olive (Ghostzapper) | Woodford | 0.30% |
+| Princess Huron '25 Colt | Tapit × Princess Huron (Union Rags) | Woodford | 0.30% |
+| Sophia Mia '25 Colt | Elite Power × Sophia Mia (Pioneerof the Nile) | Woodford | 0.30% |
+| Tiz a Ghostzapper '25 Colt | Yaupon × Tiz a Ghostzapper (Ghostzapper) | Woodford | 0.30% |
+| Todo Sola '25 Colt | Gunite × Todo Sola (Street Sense) | Woodford | 0.30% |
+| Upandcomingstar '25 Colt | Nyquist × Upandcomingstar (Into Mischief) | Woodford | 0.30% |
+| Pioneer Princess '25 Colt | Practical Joke × Pioneer Princess (Pioneerof the Nile) | Woodford | 0.30% |
+| Ursula '25 Colt | Uncle Mo × Ursula (Tapit) | Woodford | 0.30% |
+| Blunt Force '25 Colt | Jackie's Warrior × Blunt Force (Mucho Macho Man) | Woodford | 0.30% |
+| Factorofwon '25 Colt | Nyquist × Factorofwon (The Factor) | Woodford | 0.30% |
+| Havin' A Party '25 Colt | Elite Power × Havin' A Party (Emcee) | Woodford | 0.30% |
+| Miss Sephora '25 Filly | Yaupon × Miss Sephora (First Samurai) | Woodford | 0.30% |
+| Miss Exclusive '25 Colt | Not This Time × Miss Exclusive (Unbridled's Song) | Woodford | 0.30% |
+| Graceful Fancy '25 Colt | Life Is Good × Graceful Fancy (Liam's Map) | Woodford | 0.30% |
+| Casual '25 Colt | Army Mule × Casual (Creative Cause) | Woodford | 0.30% |
+| Encouraging '25 Colt | Army Mule × Encouraging (Candy Ride) | Woodford | 0.30% |
+| Kanta '25 Colt | Omaha Beach × Kanta (Into Mischief) | Woodford | 0.30% |
+
+- Woodford writes them as "Sire - Dam colt", e.g. "Flightline - Mannhall colt", and once named as
+  "NAME (Flightline - Mannhall)". Match on SIRE AND DAM TOGETHER: several dams are ordinary words
+  (Casual, Encouraging, Stave) and Goodnight Olive is a famous racemare, so the dam's name alone is not a match.
+- SIRE ALONE NEVER MATCHES, even in a Woodford email (Flightline, Nyquist, Forte, Army Mule, Elite Power,
+  Yaupon, Practical Joke and Not This Time each have more than one here).
+- Same dam, other spellings (Woodford's typos and Mike's sheet): Mannhall = Mannhal; Todo Sola = Todo Solo; Upandcomingstar = Upancomingstar; Ursula = Ursala = Urusula; Factorofwon = Factorofone; Havin' A Party = Havin A Party; Casual = Causal. Always output the handle in the table.
+- These 26 appear in STABLE UPDATES only until named. Do NOT run Step 4d workout searches for them.
+- A Woodford group update can cover all 26 at once: write ONE sentence (max 25 words) per horse, taken from that
+  horse's own quote, so the email stays a readable length.
+- Woodford horses NOT in this table or the MASTER TABLE are not Mike's.
+- When one is NAMED, keep using its handle in JSON `horse`, and open the `text` with the new name, until the
+  name is added to the MASTER TABLE.
 
 **HOW TO MATCH ONE IN AN EMAIL — the dam is the key, never the sire:**
 - An email naming the DAM ("the Imply colt", "our Velvet yearling", "Ransomed Heart's filly") → that prospect.
@@ -1043,7 +1115,8 @@ Store as ACTIVE_BARN for all of Steps 3–7. A horse NOT in ACTIVE_BARN is NOT M
 ```bash
 python3 -c "
 import json
-# ACTIVE_BARN_HORSES = list of named horse strings from your Drive read, e.g. ['Ulysses Rose','Saxony Charms',...]
+# ACTIVE_BARN_HORSES = list of horse strings from your Drive read, e.g. ['Ulysses Rose','Saxony Charms',...]
+# PLUS every UNNAMED PROSPECTS handle (the '25 Colt / '25 Filly names). Steps 3 and 4e search only for what is in this list.
 data = {'count': len(ACTIVE_BARN_HORSES), 'horses': ACTIVE_BARN_HORSES, 'source': 'spreadsheet' if len(ACTIVE_BARN_HORSES) > 0 else 'master_table_fallback'}
 open('/tmp/step_2_done.txt','w').write(json.dumps(data))
 print('STEP_2_GATE: count=' + str(data['count']) + ' source=' + data['source'])
@@ -1972,6 +2045,8 @@ print('STEP_4c_AUDIT_WRITTEN: entries=' + str(data['entries']) + ' results=' + s
 
 ## STEP 4d — WORKOUT DETAILS FROM WEB (MANDATORY for horses in ENTRIES — run regardless of WORKOUT_FOUND; also run for any other stable horse not in WORKOUT_FOUND)
 
+⚠️ SKIP every UNNAMED PROSPECTS handle ("... '25 Colt" / "... '25 Filly"): an unnamed horse cannot be searched by name.
+
 BELMONT PARK→BEL | AQUEDUCT→AQU | SARATOGA→SAR | KEENELAND→KEE | CHURCHILL DOWNS→CD | GULFSTREAM PARK→GP | SANTA ANITA→SA | DEL MAR→DMR | HORSESHOE INDIANAPOLIS→IND | PIMLICO→PIM | LAUREL PARK→LRL | FAIR GROUNDS→FG | OAKLAWN PARK→OP | MONMOUTH→MTH
 
 Source 1: `https://www.equibase.com/static/workouts/[TRACK_CODE][DATE_MMDDYY]USA-EQB.html`
@@ -2063,6 +2138,38 @@ EXECUTE THESE SEARCHES IN ORDER:
    Invoices and "Create Your Account" invites are admin, not horse news — skip them.
 7. mcp__Gmail__search_threads({"query": "from:(woodfordracing.ccsend.com OR benhaggin@woodfordracing.ccsend.com OR bill@woodford-racing.com OR ben@woodford-racing.com) newer_than:14d in:anywhere"})
    ⚠️ WOODFORD post-race emails come from `benhaggin@woodfordracing.ccsend.com` (Constant Contact bulk sender). Subject format: "HORSENAME - Chart - Race Replay - Comments - DATE - TRACK". Body contains: chart quote (verbatim), Cherie DeVaux quote, next-step plan. When you see this pattern → open every thread with get_thread and extract the horse name (subject prefix) + full trainer quote for stable_updates.
+   ⚠️ WOODFORD UNNAMED 2-YEAR-OLDS (added Jan 1 2027): group updates ("Woodford Racing ALUMNI HALL - ... Update") list them as
+   "Sire - Dam colt" and never by the MASTER_TABLE handle. These pairs ARE Mike's. Match sire AND dam together, and output
+   `horse` = the handle, `syndicate` = "Woodford", one entry per horse, `quote` = that horse's own comment (1-2 sentences, verbatim):
+   Flightline - Mannhall → Mannhall '25 Colt
+   Forte - Sea Song → Sea Song '25 Colt
+   Flightline - Sweeter Than Wine → Sweeter Than Wine '25 Colt
+   Dialed In - Team Sport → Team Sport '25 Colt
+   Constitution - Dream It Is → Dream It Is '25 Colt
+   Practical Joke - Final Escrow → Final Escrow '25 Colt
+   Nyquist - Sorrentina Lemon → Sorrentina Lemon '25 Colt
+   Forte - Stave → Stave '25 Colt
+   Flightline - Storie Blue → Storie Blue '25 Colt
+   Not This Time - Goodnight Olive → Goodnight Olive '25 Colt
+   Tapit - Princess Huron → Princess Huron '25 Colt
+   Elite Power - Sophia Mia → Sophia Mia '25 Colt
+   Yaupon - Tiz a Ghostzapper → Tiz a Ghostzapper '25 Colt
+   Gunite - Todo Sola → Todo Sola '25 Colt
+   Nyquist - Upandcomingstar → Upandcomingstar '25 Colt
+   Practical Joke - Pioneer Princess → Pioneer Princess '25 Colt
+   Uncle Mo - Ursula → Ursula '25 Colt
+   Jackie's Warrior - Blunt Force → Blunt Force '25 Colt
+   Nyquist - Factorofwon → Factorofwon '25 Colt
+   Elite Power - Havin' A Party → Havin' A Party '25 Colt
+   Yaupon - Miss Sephora → Miss Sephora '25 Filly
+   Not This Time - Miss Exclusive → Miss Exclusive '25 Colt
+   Life Is Good - Graceful Fancy → Graceful Fancy '25 Colt
+   Army Mule - Casual → Casual '25 Colt
+   Army Mule - Encouraging → Encouraging '25 Colt
+   Omaha Beach - Kanta → Kanta '25 Colt
+   Other spellings of the same dams: Mannhall = Mannhal; Todo Sola = Todo Solo; Upandcomingstar = Upancomingstar; Ursula = Ursala = Urusula; Factorofwon = Factorofone; Havin' A Party = Havin A Party; Casual = Causal.
+   If one now has a name ("NAME (Sire - Dam)"), still output the handle and include the name in the quote.
+   A Woodford pair not listed here and not in MASTER_TABLE is NOT Mike's: skip it.
 
 8. mcp__Gmail__search_threads({"query": "(sold OR claimed OR \"sales day\" OR \"through the ring\" OR purchased OR \"bought back\" OR RNA OR \"not sold\" OR \"private sale\") from:(teamvalor.com OR eclipsetbpartners.com OR joincommonwealth.com OR woodford OR woodfordracing.ccsend.com OR middlehamparkracing.net OR middlehamparkoffice@gmail.com OR liam.middlehamparkracing@gmail.com OR wasabistables.com OR finalfurlongracingstable.com OR rtpsyndicate.co.uk OR rtpracing OR rainbowsendracingstable@gmail.com OR stableconnect.app OR bradleythoroughbreds.com OR prb-bradleythoroughbreds.com@shared1.ccsend.com OR noreply@theracingmanager.com) newer_than:14d in:anywhere"})
    ⚠️ MARKET TRANSACTIONS (added Dec 2 2026 — MISSED: Team Valor's "CALMLY - Sold", emily@teamvalor.com, Dec 1:
@@ -3090,7 +3197,18 @@ MASTER = {'ulysses rose','tellus mater','saxony charms','celestial siren','cuban
   'cs incharge \'25 filly','indian charm \'25 filly','velvet \'25 filly','codorniz',   # Dec 28 2026: Indian Charm filly named Codorniz
   'ransomed heart \'25 filly','blinkers \'25 filly','imply \'25 filly','imply \'25 colt',
   # Oct 19 2026 additions. maria-lee is an alias: Middleham Park spell the dam Maria Lee.
-  'marie lee \'25 colt','maria lee \'25 colt','off my stage \'25 filly','theia \'25 filly'}
+  'marie lee \'25 colt','maria lee \'25 colt','off my stage \'25 filly','theia \'25 filly',
+  # Jan 1 2027: 26 unnamed Woodford 2yos, incl. alias dam spellings.
+  "mannhall '25 colt","mannhal '25 colt","sea song '25 colt","sweeter than wine '25 colt",
+  "team sport '25 colt","dream it is '25 colt","final escrow '25 colt","sorrentina lemon '25 colt",
+  "stave '25 colt","storie blue '25 colt","goodnight olive '25 colt","princess huron '25 colt",
+  "sophia mia '25 colt","tiz a ghostzapper '25 colt","todo sola '25 colt","todo solo '25 colt",
+  "upandcomingstar '25 colt","upancomingstar '25 colt","pioneer princess '25 colt","ursula '25 colt",
+  "ursala '25 colt","urusula '25 colt","blunt force '25 colt","factorofwon '25 colt",
+  "factorofone '25 colt","havin' a party '25 colt","havin a party '25 colt","miss sephora '25 filly",
+  "miss exclusive '25 colt","graceful fancy '25 colt","casual '25 colt","causal '25 colt",
+  "encouraging '25 colt","kanta '25 colt",
+  }
 d = json.load(open('/tmp/digest_data.json'))
 ms = d.get('my_stable', {})
 print('JSON OK:')
@@ -4265,6 +4383,19 @@ MASTER = {
   # Oct 19 2026 additions. Middleham Park spell the Marie Lee dam "Maria Lee" — accept both.
   "marie lee '25 colt":'Middleham Park', "maria lee '25 colt":'Middleham Park',
   "off my stage '25 filly":'Bradley Thoroughbreds', "theia '25 filly":'Bradley Thoroughbreds',
+  # Jan 1 2027: 26 unnamed Woodford 2yos, incl. alias dam spellings.
+  "mannhall '25 colt":'Woodford',"mannhal '25 colt":'Woodford',"sea song '25 colt":'Woodford',
+  "sweeter than wine '25 colt":'Woodford',"team sport '25 colt":'Woodford',"dream it is '25 colt":'Woodford',
+  "final escrow '25 colt":'Woodford',"sorrentina lemon '25 colt":'Woodford',"stave '25 colt":'Woodford',
+  "storie blue '25 colt":'Woodford',"goodnight olive '25 colt":'Woodford',"princess huron '25 colt":'Woodford',
+  "sophia mia '25 colt":'Woodford',"tiz a ghostzapper '25 colt":'Woodford',"todo sola '25 colt":'Woodford',
+  "todo solo '25 colt":'Woodford',"upandcomingstar '25 colt":'Woodford',"upancomingstar '25 colt":'Woodford',
+  "pioneer princess '25 colt":'Woodford',"ursula '25 colt":'Woodford',"ursala '25 colt":'Woodford',
+  "urusula '25 colt":'Woodford',"blunt force '25 colt":'Woodford',"factorofwon '25 colt":'Woodford',
+  "factorofone '25 colt":'Woodford',"havin' a party '25 colt":'Woodford',"havin a party '25 colt":'Woodford',
+  "miss sephora '25 filly":'Woodford',"miss exclusive '25 colt":'Woodford',"graceful fancy '25 colt":'Woodford',
+  "casual '25 colt":'Woodford',"causal '25 colt":'Woodford',"encouraging '25 colt":'Woodford',
+  "kanta '25 colt":'Woodford',
 }
 FLAGS = {
   'USA':'\U0001f1fa\U0001f1f8','GB':'\U0001f1ec\U0001f1e7','IRE':'\U0001f1ee\U0001f1ea',
@@ -4700,7 +4831,17 @@ if upd:
         groups[syn].append(u)
     for syn in gorder:
         s2 += '<div style="font-size:13px;font-weight:bold;text-decoration:underline;color:#1a1a2e;padding:8px 22px 4px;font-family:Georgia,serif">' + syn.upper() + '</div>\n'
-        for u in groups[syn]: s2 += row(u.get('horse'),u.get('syndicate'),u.get('text'),u.get('place', 1 if u.get('win') else 0),bool(u.get('black_type')))
+        # Jan 1 2027: a Woodford group update covers 26 unnamed 2yos at once. Full rows cost ~1.2 KB each and would
+        # push the email past Gmail's ~102 KB clipping limit, so 4+ unnamed prospects share one badge and one list.
+        _unn = [u for u in groups[syn] if _re.search(r"'25 (?:colt|filly)$", str(u.get('horse','')).strip(), _re.I)]
+        if len(_unn) < 4: _unn = []
+        for u in groups[syn]:
+            if any(u is _x for _x in _unn): continue
+            s2 += row(u.get('horse'),u.get('syndicate'),u.get('text'),u.get('place', 1 if u.get('win') else 0),bool(u.get('black_type')))
+        if _unn:
+            s2 += ('<div class="stable-row"><div class="stable-h4">UNNAMED 2-YEAR-OLDS&nbsp;' + silk(syn, '') + '</div><p>'
+                   + '<br><br>\n'.join('<b>' + str(u.get('horse','')) + '</b><br>' + str(u.get('text') or '') for u in _unn)
+                   + '</p></div>\n<div class="horse-gap"></div>\n')
 else:
     s2 += '<div class="stable-no-news">No stable updates this week.</div>\n'
 s2 += '<div style="height:20px;background:#fff"></div>\n'
@@ -5434,6 +5575,7 @@ except Exception as e:
 - SUBSECTION HEADERS EXACT (LOCKED): MY STABLE has exactly 3 subsection headers, VERBATIM: `📋 ENTRIES — NEXT 7 DAYS` | `🏁 RESULTS — LAST 7 DAYS` | `🏃 WORKS — LAST 7 DAYS`. No 4th subsection. No UPDATES & NEWS inside MY STABLE.
 - STABLE UPDATES SECTION (LOCKED): Section 2 uses `<div class="section-header"><h2><span class="sh-icon">🐎</span>Stable Updates</h2></div>`. Content = MASTER TABLE horses only, grouped by syndicate, stable-row format with silk badges.
 - HORSE ENTRY SPACING (LOCKED): `<div class="horse-gap"></div>` between every stable-row. Also at top and bottom of each subsection-wrap.
+- UNNAMED 2-YEAR-OLDS LIST (Jan 1 2027): when 4+ unnamed prospects of one syndicate have updates, the Step 7.5 generator lists them together under ONE syndicate badge to stay below Gmail's clipping limit. Still write one normal stable_updates entry per horse in the JSON.
 - SILK BADGE IN EVERY HORSE ENTRY (LOCKED — TABLE-BASED, NOT SPANS): Every horse div.stable-h4 = `HORSENAME [silk badge table]`. The badge is an inline `<table>` produced by `_badge(c1, c2, label)` in Step 7.5 — NEVER a `<span>` with background-color. Gmail strips `display:inline-block` from spans, making span-based color squares invisible. `<td bgcolor="">` is the ONLY reliable email-safe colored element. NEVER write horse name and syndicate as plain text. NEVER use class="stable-tag" as the badge (that CSS class is vestigial). The generator `_badge()` function produces the correct HTML automatically — the agent has no control over badge format.
 - SILK COLORED SQUARES ARE PERMANENT AND IMMUTABLE (LOCKED — AGENT CANNOT CHANGE OR REMOVE THEM): The two colored cells inside every silk badge MUST appear in every rendered email. These are `<td>` elements with `bgcolor=` attribute + `background-color` inline style, produced by `_badge()` in Step 7.5. NEVER span-based. If Step 8 verification finds `bgcolor=` or `display:inline-table` absent, that means silk badges are missing — CRITICAL failure, re-run Step 7.5 immediately. Always write JSON syndicate values in exact title-case: Eclipse, Team Valor, Commonwealth, Woodford, Middleham Park, Wasabi, Final Furlong, RTP Racing, Rainbows End, Bradley Thoroughbreds.
 - GRADE ICONS (LOCKED — ZERO EXCEPTIONS): Every race row in every Stakes Recap table AND every Upcoming table MUST start with the grade icon span HTML. NEVER write "G1", "G2", "G3", or "LR" as bare text in any race cell. The exact required HTML for each grade:

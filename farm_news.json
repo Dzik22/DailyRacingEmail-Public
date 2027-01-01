@@ -1,6 +1,6 @@
 {
- "for_date": "2026-12-31",
- "built_utc": "2026-12-31T15:14:36.694726Z",
+ "for_date": "2027-01-01",
+ "built_utc": "2027-01-01T08:11:02.511978Z",
  "sources": {
   "Gainesway": "ok 0",
   "Claiborne": "ok 5",
@@ -9,7 +9,7 @@
   "Airdrie Stud": "ok 0",
   "Lane's End": "fail HTTP 404",
   "Hill 'n' Dale": "ok 0 new",
-  "Mill Ridge": "ok 0 new",
+  "Mill Ridge": "ok 3 new",
   "Murmur Farm": "ok 0 new",
   "TDN": "ok 2, 0 graded wins"
  },
@@ -76,6 +76,39 @@
   }
  ],
  "items": [
+  {
+   "date": "2027-01-01",
+   "farm": "Mill Ridge",
+   "sires": [
+    "Casa Creed"
+   ],
+   "title": "Few turf horses win at the highest level both sprinting and going a mile. Fewer do it at age seven. Across seven seasons with Hall of Fame trainer Bill Mott, Casa Creed took owners Lee Einsidler and Mike Francesa to four G1 victories and an on the board finish in 15 graded stakes.",
+   "link": "https://www.millridge.com/casa-creed",
+   "graded": true,
+   "kind": "page"
+  },
+  {
+   "date": "2027-01-01",
+   "farm": "Mill Ridge",
+   "sires": [
+    "Casa Creed"
+   ],
+   "title": "Casa Creed retired in 2024 with nine wins, five seconds and six thirds from 36 starts, and earnings of $2,691,308. Precocious enough to win at two, fast enough to win Grade 1 sprints and tough enough to reach his peak at seven, he brings speed, class and durability to Mill Ridge",
+   "link": "https://www.millridge.com/casa-creed",
+   "graded": true,
+   "kind": "page"
+  },
+  {
+   "date": "2027-01-01",
+   "farm": "Mill Ridge",
+   "sires": [
+    "Casa Creed"
+   ],
+   "title": "$2,691,308 in Earnings",
+   "link": "https://www.millridge.com/casa-creed",
+   "graded": false,
+   "kind": "page"
+  },
   {
    "date": "2026-12-31",
    "farm": "Murmur Farm",
@@ -213,39 +246,19 @@
    "Oscar Performance",
    "Stallion History",
    "Mill Ridge Club",
-   "2027 Stud Fee: $7,500 LF",
+   "Jimmy Creed - Achalaya, by Bellamy Road",
+   "Few turf horses win at the highest level both sprinting and going a mile. Fewer do it at age seven. Across seven seasons with Hall of Fame trainer Bill Mott, Casa Creed took owners Lee Einsidler and Mike Francesa to four G1 victories and an on the board finish in 15 graded stakes.",
+   "Saratoga remained his stage. Five wins and an appearance in seven consecutive years earned him the nickname \"The Mayor of Saratoga.\"",
+   "Casa Creed retired in 2024 with nine wins, five seconds and six thirds from 36 starts, and earnings of $2,691,308. Precocious enough to win at two, fast enough to win Grade 1 sprints and tough enough to reach his peak at seven, he brings speed, class and durability to Mill Ridge",
    "Four-Time Grade 1 Winner",
-   "$2,691,308 Earnings",
+   "$2,691,308 in Earnings",
    "“Never x-rayed in seven years.” - Bill Mott",
    ") Triple Digit Beyer Speedfigures",
    ") in Graded Stakes on turf including (",
    ") Grade 1 races and earning nearly $2.7m.",
    ") starts in Graded Stakes he was beaten more than (",
-   "“He was a fan favorite in Saratoga where they called him '",
-   "' for running (",
-   ") years in a row '20-'24 in the two-turn mile,",
-   "Fourstardave (G1)",
-   "winning twice in '22 & '23.",
-   "And at Belmont, he ran in the six-furlong sprint,",
-   "from '21-'24 and again won twice.”",
-   "Mill Ridge/Glen Hill Stallions",
-   "CASA CREED into a (",
-   ") share Syndicate with outstanding breeders, many of whom are in Oscar Performance & Aloha West syndicates, for",
-   "and will include (",
-   ") seasons a year for (",
-   ") years and will stand for",
-   ". We only syndicated 25 shares at this time.",
-   "And, you benefit from '",
-   "' incentive where the registered breeder qualifies for a 'free season' when/if that foal wins straight maiden race at 2 or 3yo, thus, '",
-   "rewarding you down the road",
    "data-localized=\"{\"invalidVideo\":\"Invalid video embed.\",\"playButton\":\"Play\"}\"",
    "data-config-loading=\"\"",
-   "2023 Grade 1 Fourstardave",
-   "2022 Grade 1 Fourstardave",
-   "2021 Grade 1 Jaipur",
-   "2023 Grade 3 Kelso",
-   "2022 Grade 1 Jaipur",
-   "2019 Grade 2 National Museum of Racing and Hall of Fame",
    "TDN: ‘Brilliant from Two to Eight’, Mill Ridge Makes a Case for Casa Creed",
    "“A turf horse launching his stud career at the age of nine might go against the stallion market grain in Kentucky, but Mill Ridge Farm has already shown a knack for bucking those trends and doing so successfully.”",
    "Mill Ridge Farm",

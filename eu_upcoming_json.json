@@ -1,14 +1,14 @@
 [
  {
-  "day_label": "YESTERDAY — Thu Dec 31",
+  "day_label": "YESTERDAY — Fri Jan 1",
   "races": []
  },
  {
-  "day_label": "TODAY — Fri Jan 1",
+  "day_label": "TODAY — Sat Jan 2",
   "races": []
  },
  {
-  "day_label": "TOMORROW — Next 7 days from Sat Jan 2",
+  "day_label": "TOMORROW — Next 7 days from Sun Jan 3",
   "races": []
  }
 ]
